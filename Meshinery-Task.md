@@ -1,5 +1,3 @@
-# MeshineryTasks
-
 A Meshinery Tasks gives you a complete overview about what is happening in this specified business unit of work
 (on a broader scheme), by defining WHEN and HOW something happens. WHAT is defined by MeshineryProcessors.
 
