@@ -1,5 +1,3 @@
-# Mysql Connector
-
     <dependency>
         <groupId>io.github.askmeagain</groupId>
         <artifactId>meshinery-mysql-connector</artifactId>
