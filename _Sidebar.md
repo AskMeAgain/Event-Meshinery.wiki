@@ -3,11 +3,23 @@
 * [Home][home]
 * [Getting Started][gettingstarted]
 * [Core Architecture][architecture]
-    * [MeshineryDataContext][architecture]
-    * [MeshineryTask][architecture]
-    * [MeshineryProcessor][architecture]
-    * [MeshineryConnector][architecture]
-    * [MeshineryScheduler][architecture]
+    * [MeshineryDataContext][meshinerydatacontext]
+    * [MeshineryTask][meshinerytask]
+    * [MeshineryProcessor][meshineryprocessor]
+    * [MeshineryConnector][meshineryconnector]
+    * [MeshineryScheduler][meshineryscheduler]
+* [Maven Packages Overview][packagesoverview]
+    * [Core][core]
+        * [Core-Spring][corespring]
+    * [Draw][draw]
+        * [Draw-Spring][drawspring]
+    * [Monitoring][monitoring]
+        * [Monitoring-Spring][monitoringspring]
+    * Connectors
+        * [Kafka][kafka]
+            * [Kafka-Spring][kafkaspring]
+        * [Mysql][mysql]
+            * [Mysql-Spring][mysqlspring]
 
 [home]: https://github.com/myproject/wiki/Home
 [gettingstarted]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Getting-Started
