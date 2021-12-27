@@ -1,5 +1,3 @@
-# Meshinery Monitoring
-
 This package is the basis for the spring monitoring implementation, but you can use it without
 the spring integration. It uses [io.prometheus:simpleclient_common](https://github.com/prometheus/client_java)
 
