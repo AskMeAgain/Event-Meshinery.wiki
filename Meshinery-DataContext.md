@@ -1,5 +1,3 @@
-# DataContext
-
 A dataContext is the event data which gets passed to processors and is used for signaling the next step in your
 application.
 
