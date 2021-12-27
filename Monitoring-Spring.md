@@ -1,5 +1,3 @@
-# Meshinery Monitoring Spring Integration
-
 This spring integration adds monitoring to your MeshineryApplications:
 
 * Automatically track the execution time of all tasks
