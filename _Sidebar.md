@@ -21,7 +21,7 @@
         * [Mysql][mysql]
             * [Mysql Spring][mysqlspring]
 
-[home]: https://github.com/myproject/wiki/Home
+[home]: https://github.com/AskMeAgain/Event-Meshinery/wiki
 [gettingstarted]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Getting-Started
 [architecture]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Meshinery-Core-Architecture
 [meshinerydatacontext]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Meshinery-DataContext
