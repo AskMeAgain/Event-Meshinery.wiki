@@ -1,5 +1,3 @@
-# Meshinery Drawing Spring Integration
-
     <dependency>
         <groupId>io.github.askmeagain</groupId>
         <artifactId>meshinery-draw-spring</artifactId>
