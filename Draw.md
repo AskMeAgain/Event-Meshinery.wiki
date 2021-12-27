@@ -11,4 +11,4 @@ via  [GraphStream](https://graphstream-project.org/) and you can even style them
 
 [Css Style Reference](https://graphstream-project.org/doc/Advanced-Concepts/GraphStream-CSS-Reference/)
 
-![example-graph](./example-graph.png)
+![example-graph](https://github.com/AskMeAgain/Event-Meshinery/blob/master/modules/meshinery-draw/example-graph.png)
