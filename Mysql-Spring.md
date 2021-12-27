@@ -1,5 +1,3 @@
-# Mysql Connector Spring Integration
-
     <dependency>
         <groupId>io.github.askmeagain</groupId>
         <artifactId>meshinery-mysql-connector-spring</artifactId>
