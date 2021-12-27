@@ -1,5 +1,3 @@
-# Kafka Connector
-
 This package adds the Kafka state store sources.
 
 ## Installation
