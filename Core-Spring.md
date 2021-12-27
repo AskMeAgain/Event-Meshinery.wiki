@@ -1,5 +1,3 @@
-# Meshinery Spring Integration
-
 This package provides an AutoConfiguration class which you can use to bootstrap your applications.
 
     <dependency>
