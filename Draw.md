@@ -1,5 +1,3 @@
-# Meshinery Drawing
-
     <dependency>
         <groupId>io.github.askmeagain</groupId>
         <artifactId>meshinery-draw</artifactId>
