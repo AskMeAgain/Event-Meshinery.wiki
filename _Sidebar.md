@@ -2,6 +2,7 @@
 
 * [Home][home]
 * [Getting Started][gettingstarted]
+* [Cookbook][cookbook]
 * [Core Architecture][architecture]
     * [Meshinery DataContext][meshinerydatacontext]
     * [Meshinery Task][meshinerytask]
@@ -23,6 +24,7 @@
 
 [home]: https://github.com/AskMeAgain/Event-Meshinery/wiki
 [gettingstarted]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Getting-Started
+[cookbook]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Cookbook
 [architecture]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Meshinery-Core-Architecture
 [meshinerydatacontext]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Meshinery-DataContext
 [meshinerytask]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Meshinery-Task
