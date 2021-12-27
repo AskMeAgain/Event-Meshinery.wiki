@@ -29,4 +29,14 @@
 [meshineryprocessor]: https://github.com/AskMeAgain/Event-Meshinery/wiki/MeshineryProcessor
 [meshineryconnector]: https://github.com/AskMeAgain/Event-Meshinery/wiki/MeshineryConnector
 [meshineryscheduler]: https://github.com/AskMeAgain/Event-Meshinery/wiki/MeshineryScheduler
-[packagesoverview]: https://github.com/AskMeAgain/Event-Meshinery/wiki/MeshineryScheduler
+[packagesoverview]: https://github.com/
+[core]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Core
+[corespring]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Core-Spring
+[draw]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Draw
+[drawspring]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Draw---Spring
+[monitoring]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Monitoring
+[monitoringspring]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Monitoring-Spring
+[kafka]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Kafka
+[kafkaspring]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Kafka-Spring
+[mysql]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Mysql
+[mysqlspring]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Mysql-Spring
