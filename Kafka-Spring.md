@@ -1,5 +1,3 @@
-# Kafka Connector Spring Integration
-
     <dependency>
         <groupId>io.github.askmeagain</groupId>
         <artifactId>meshinery-kafka-connector-spring</artifactId>
