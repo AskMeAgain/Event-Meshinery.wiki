@@ -1,5 +1,3 @@
-# RoundRobinScheduler
-
 The execution of all MeshineryTasks is done by providing a list of tasks to a MeshineryScheduler (currently only
 RoundRobinScheduler). The scheduler also provides a way to specify backpressure, so the application is not getting
 overwhelmed.
