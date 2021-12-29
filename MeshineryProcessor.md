@@ -1,5 +1,3 @@
-# MeshineryProcessor
-
 Processors are the most important parts of the framework: they define what the application should do . 
 Even "behind the scenes" stuff like writing new events are all done via processors.
 
