@@ -1,5 +1,3 @@
-# Sources/Connectors
-
 Here is a general overview over all state store sources and utility sources.
 
 ## InputSource & OutputSource & Connectors
