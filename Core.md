@@ -1,5 +1,3 @@
-# Meshinery-Core
-
     <dependency>
          <groupId>io.github.askmeagain</groupId>
          <artifactId>meshinery-core</artifactId>
