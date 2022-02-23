@@ -97,6 +97,29 @@ MemorySource.
 | meshinery.core.inject | -  | This is a list where you add a fully qualified name to make it eligible for injecting via rest endpoint|
 | meshinery.core.shutdown-on-error | false | shutdowns the scheduler on error | 
 | meshinery.core.shutdown-on-finished | true | shutdowns the spring app context when finished | 
+| meshinery.core.task-properties | - | See [below](#automatic-spring-task-property-injection) | 
+
+### Automatic Spring Task property injection
+
+if you use the spring integration, then properties under meshinery.core.task-properties are directly injected into MeshineryTasks.
+
+The format is: `meshinery.core.task-properties.TASK_NAME.PROPERTY_NAME=PROPERTY_VALUE`
+
+With the following property
+
+    meshinery.core.task-a.test-value=1234
+
+And assuming that the following processor is running on a task named "task-a", "test-value=1234" is available from within a processor/input source
+
+    public class TaskDataTestProcessor implements MeshineryProcessor<TestContext, TestContext> {
+
+      @Override
+      public CompletableFuture<TestContext> processAsync(TestContext context, Executor executor) {
+        var importantValue = getTaskData().getSingle("test-value"); //will be 1234
+        return CompletableFuture.completedFuture(context);
+      }
+    }
+
 
 ## Hooks
 
