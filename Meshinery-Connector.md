@@ -75,6 +75,18 @@ see [SignalingInputSource](#SignalingInputSource)).
         .read("0/3 * * * * *", executorService) //this cron will be executed.
         .write("start"); //the "constant" datacontext will be written when the cron is true
 
+### Dynamic Key Source
+
+Sometimes you want to use different input keys, depending on another input source. There exists a `DynamicKeyConnector` for this.
+
+    var dynamicConnector = DynamicKeyConnector.<String, TestContext>builder()
+        .name("abc")
+        .keySupplier(ctx -> List.of(ctx.getId())) //here the key will be dynamically created based on the outerInputSource
+        .outerInputSource(innerConnector) //this will be initial signal which will feed the keySupplier
+        .innerInputSource(innerConnector) //the result of the keySupplier will be fed into the getInput() method of the inner source
+        .innerOutputSource(innerOutputMock) //this outpur source will be used to write data to statestores
+        .build();
+
 ### Signaling Input Source <a name="SignalingInputSource"></a>
 
 This source combines two inputsources. It will ask the signal inputsource for input and if a result is returned, it will
