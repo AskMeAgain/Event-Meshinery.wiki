@@ -77,13 +77,18 @@ providing an id. This is used for different utility Sources.
 The following Script is needed for **each** dataContext as the source distinguishes the tables via the provided
 dataContext.
 
-    CREATE TABLE `XXX_CONTEXT_JAVA_SIMPLE_CLASS_NAME_XXX`
+    CREATE TABLE `TestContext`
     (
     `eid`       bigint       NOT NULL AUTO_INCREMENT,
     `id`        varchar(100) NOT NULL,
-    `state`     varchar(100) NOT NULL,
-    `processed` tinyint(1)   NOT NULL,
     `context`   json         NOT NULL,
+    `processed` tinyint(1) NOT NULL DEFAULT 0,
+    `state`     varchar(100) NOT NULL,
     PRIMARY KEY (`eid`),
-    UNIQUE KEY(id, state, processed)
+    UNIQUE INDEX (id, state),
+    INDEX (processed, state)
     ) ENGINE=InnoDB;
+
+## Performance
+
+This connector isnt as performant as the Kafka one. This one can handle ~ 20 msg/s.
