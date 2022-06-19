@@ -17,3 +17,8 @@ This package adds the Kafka state store sources.
 ### Passing configuration to KafkaConsumer/Producer
 
 The property map inside the MeshineryKafkaProperties is directly passed to the consumer/producer.
+
+
+### Benchmark
+
+It is recommended to use this connector only in a scenario where < 120 msg/s 
