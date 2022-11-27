@@ -2,7 +2,6 @@
 
 * [Home][home]
 * [Getting Started][gettingstarted]
-* [Cookbook][cookbook]
 * [Core Architecture][architecture]
     * [Meshinery DataContext][meshinerydatacontext]
     * [Meshinery Task][meshinerytask]
@@ -21,6 +20,8 @@
             * [Kafka Spring][kafkaspring]
         * [Mysql][mysql]
             * [Mysql Spring][mysqlspring]
+* [Cookbook][cookbook]
+
 
 [home]: https://github.com/AskMeAgain/Event-Meshinery/wiki
 [gettingstarted]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Getting-Started
