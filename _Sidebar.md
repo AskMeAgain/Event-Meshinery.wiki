@@ -20,6 +20,10 @@
             * [Kafka Spring][kafkaspring]
         * [Mysql][mysql]
             * [Mysql Spring][mysqlspring]
+        * [PubSub][pubsub]
+            * [PubSub Spring][pubsubspring]
+        * [Postgres][postgres]
+            * [Postgres Spring][postgresspring]
 * [Cookbook][cookbook]
 
 
@@ -43,3 +47,7 @@
 [kafkaspring]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Kafka-Spring
 [mysql]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Mysql
 [mysqlspring]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Mysql-Spring
+[pubsub]: https://github.com/AskMeAgain/Event-Meshinery/wiki/PubSub
+[pubsubspring]: https://github.com/AskMeAgain/Event-Meshinery/wiki/PubSub-Spring
+[postgres]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Postgres
+[postgresspring]: https://github.com/AskMeAgain/Event-Meshinery/wiki/Postgres-Spring
